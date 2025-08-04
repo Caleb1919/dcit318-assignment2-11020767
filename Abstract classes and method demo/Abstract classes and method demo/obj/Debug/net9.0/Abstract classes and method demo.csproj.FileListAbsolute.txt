@@ -1,0 +1,14 @@
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\bin\Debug\net9.0\Abstract classes and method demo.exe
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\bin\Debug\net9.0\Abstract classes and method demo.deps.json
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\bin\Debug\net9.0\Abstract classes and method demo.runtimeconfig.json
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\bin\Debug\net9.0\Abstract classes and method demo.dll
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\bin\Debug\net9.0\Abstract classes and method demo.pdb
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.dll
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\refint\Abstract classes and method demo.dll
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.pdb
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\Abstract classes and method demo.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\Abstract classes and method demo\Abstract classes and method demo\obj\Debug\net9.0\ref\Abstract classes and method demo.dll
