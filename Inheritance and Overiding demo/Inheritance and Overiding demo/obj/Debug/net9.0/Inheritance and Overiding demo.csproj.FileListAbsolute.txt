@@ -1,0 +1,14 @@
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\bin\Debug\net9.0\Inheritance and Overiding demo.exe
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\bin\Debug\net9.0\Inheritance and Overiding demo.deps.json
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\bin\Debug\net9.0\Inheritance and Overiding demo.runtimeconfig.json
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\bin\Debug\net9.0\Inheritance and Overiding demo.dll
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\bin\Debug\net9.0\Inheritance and Overiding demo.pdb
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.dll
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\refint\Inheritance and Overiding demo.dll
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.pdb
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\Inheritance and Overiding demo.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\Inheritance and Overiding demo\Inheritance and Overiding demo\obj\Debug\net9.0\ref\Inheritance and Overiding demo.dll
